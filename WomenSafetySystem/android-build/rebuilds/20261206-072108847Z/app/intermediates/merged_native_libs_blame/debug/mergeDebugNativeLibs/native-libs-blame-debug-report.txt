@@ -1,0 +1,4 @@
+lib/arm64-v8a/libmaplibre.so->org.maplibre.gl:android-sdk-opengl:13.5.2
+lib/armeabi-v7a/libmaplibre.so->org.maplibre.gl:android-sdk-opengl:13.5.2
+lib/x86/libmaplibre.so->org.maplibre.gl:android-sdk-opengl:13.5.2
+lib/x86_64/libmaplibre.so->org.maplibre.gl:android-sdk-opengl:13.5.2

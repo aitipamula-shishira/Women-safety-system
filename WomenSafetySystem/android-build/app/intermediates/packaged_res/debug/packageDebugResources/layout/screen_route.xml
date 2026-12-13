@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Choose source and destination" android:textSize="24sp" android:textStyle="bold"/>
+    <AutoCompleteTextView android:id="@+id/source" android:layout_width="match_parent" android:layout_height="60dp" android:hint="Source area" android:inputType="text" android:completionThreshold="1"/>
+    <include layout="@layout/panel_location"/>
+    <AutoCompleteTextView android:id="@+id/destination" android:layout_width="match_parent" android:layout_height="60dp" android:hint="Destination area" android:inputType="text" android:completionThreshold="1"/>
+    <Button android:id="@+id/analyze" android:layout_width="match_parent" android:layout_height="60dp" android:text="Compare routes and estimated risk"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Select supported Hyderabad area names. Live OSRM supplies available road routes. A service failure in demo mode returns one labelled illustrative connector." android:padding="12dp"/>
+</LinearLayout>

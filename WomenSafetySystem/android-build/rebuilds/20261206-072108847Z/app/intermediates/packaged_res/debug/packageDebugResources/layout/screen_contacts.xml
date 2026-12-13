@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <EditText android:id="@+id/contactName" android:layout_width="match_parent" android:layout_height="56dp" android:hint="Contact name" android:inputType="textPersonName"/>
+    <EditText android:id="@+id/contactPhone" android:layout_width="match_parent" android:layout_height="56dp" android:hint="Phone (7–15 digits, optional +)" android:inputType="phone"/>
+    <Button android:id="@+id/addContact" android:layout_width="match_parent" android:layout_height="56dp" android:text="Save contact"/>
+    <LinearLayout android:id="@+id/contactList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+</LinearLayout>

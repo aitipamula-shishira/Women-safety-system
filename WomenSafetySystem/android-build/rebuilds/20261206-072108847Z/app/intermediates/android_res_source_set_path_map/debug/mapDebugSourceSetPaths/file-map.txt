@@ -1,0 +1,8 @@
+com.example.womensafetyapp-pngs-0 C:\Users\Haripriya\AppData\Local\WomenSafetySystem\android-build\rebuilds\20261206-072108847Z\app\generated\res\pngs\debug
+com.example.womensafetyapp-updated_navigation_xml-1 C:\Users\Haripriya\AppData\Local\WomenSafetySystem\android-build\rebuilds\20261206-072108847Z\app\generated\updated_navigation_xml\debug
+com.example.womensafetyapp-packageDebugResources-2 C:\Users\Haripriya\AppData\Local\WomenSafetySystem\android-build\rebuilds\20261206-072108847Z\app\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.womensafetyapp-packageDebugResources-3 C:\Users\Haripriya\AppData\Local\WomenSafetySystem\android-build\rebuilds\20261206-072108847Z\app\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.womensafetyapp-debug-4 C:\Users\Haripriya\AppData\Local\WomenSafetySystem\android-build\rebuilds\20261206-072108847Z\app\intermediates\merged_res\debug\mergeDebugResources
+com.example.womensafetyapp-debug-5 C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\debug\res
+com.example.womensafetyapp-main-6 C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\res
+gradleHome-0 C:\Users\Haripriya\.gradle

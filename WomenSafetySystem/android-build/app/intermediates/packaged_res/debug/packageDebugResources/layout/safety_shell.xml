@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/shell" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#F3F5FA">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical" android:background="#243C62">
+        <TextView android:id="@+id/header" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Women's Safety" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="22sp"/>
+        <Button android:id="@+id/homeNav" android:layout_width="wrap_content" android:layout_height="48dp" android:text="Home"/>
+    </LinearLayout>
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp" android:textSize="14sp" android:textColor="#243C62" android:accessibilityLiveRegion="polite" android:text="Synthetic estimates. No guarantee of safety."/>
+    <ProgressBar android:id="@+id/loading" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:indeterminate="true" android:visibility="gone"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <FrameLayout android:id="@+id/content" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp"/>
+    </ScrollView>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="For urgent help, use your local emergency services." android:textColor="#526078" android:textSize="12sp" android:padding="10dp"/>
+</LinearLayout>

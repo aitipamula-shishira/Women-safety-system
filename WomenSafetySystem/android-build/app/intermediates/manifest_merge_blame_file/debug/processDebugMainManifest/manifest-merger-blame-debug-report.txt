@@ -1,0 +1,202 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.womensafetyapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="37" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+13-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:7:5-79
+13-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:7:22-76
+14    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+14-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:8:5-81
+14-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:8:22-78
+15    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+15-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:9:5-79
+15-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:9:22-76
+16    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+16-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:10:5-71
+16-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:10:22-68
+17    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+17-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:11:5-77
+17-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:11:22-74
+18
+19    <queries>
+19-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:12:5-18:15
+20        <intent>
+20-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:13:9-85
+21            <action android:name="android.speech.RecognitionService" />
+21-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:13:17-76
+21-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:13:25-73
+22        </intent>
+23        <intent>
+23-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:14:9-17:18
+24            <action android:name="android.intent.action.SEND" />
+24-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:15:13-65
+24-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:15:21-62
+25
+26            <data android:mimeType="audio/mp4" />
+26-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:16:13-50
+26-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:16:19-47
+27        </intent>
+28    </queries>
+29
+30    <uses-feature
+30-->[org.maplibre.gl:android-sdk-opengl:13.5.2] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\638b58ba73548fc96334587224e8c873\transformed\android-sdk-opengl-13.5.2\AndroidManifest.xml:7:5-9:36
+31        android:name="android.hardware.wifi"
+31-->[org.maplibre.gl:android-sdk-opengl:13.5.2] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\638b58ba73548fc96334587224e8c873\transformed\android-sdk-opengl-13.5.2\AndroidManifest.xml:8:9-45
+32        android:required="false" />
+32-->[org.maplibre.gl:android-sdk-opengl:13.5.2] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\638b58ba73548fc96334587224e8c873\transformed\android-sdk-opengl-13.5.2\AndroidManifest.xml:9:9-33
+33
+34    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+34-->[org.maplibre.gl:android-sdk-opengl:13.5.2] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\638b58ba73548fc96334587224e8c873\transformed\android-sdk-opengl-13.5.2\AndroidManifest.xml:13:5-76
+34-->[org.maplibre.gl:android-sdk-opengl:13.5.2] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\638b58ba73548fc96334587224e8c873\transformed\android-sdk-opengl-13.5.2\AndroidManifest.xml:13:22-73
+35
+36    <permission
+36-->[androidx.core:core:1.13.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\ffb9e4b9c954fedfa7598bd19ac2b7ed\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+37        android:name="com.example.womensafetyapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+37-->[androidx.core:core:1.13.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\ffb9e4b9c954fedfa7598bd19ac2b7ed\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+38        android:protectionLevel="signature" />
+38-->[androidx.core:core:1.13.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\ffb9e4b9c954fedfa7598bd19ac2b7ed\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+39
+40    <uses-permission android:name="com.example.womensafetyapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+40-->[androidx.core:core:1.13.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\ffb9e4b9c954fedfa7598bd19ac2b7ed\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+40-->[androidx.core:core:1.13.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\ffb9e4b9c954fedfa7598bd19ac2b7ed\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+41
+42    <application
+42-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:19:5-47:19
+43        android:allowBackup="false"
+43-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:20:9-36
+44        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+44-->[androidx.core:core:1.13.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\ffb9e4b9c954fedfa7598bd19ac2b7ed\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+45        android:dataExtractionRules="@xml/data_extraction_rules"
+45-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:21:9-65
+46        android:debuggable="true"
+47        android:extractNativeLibs="false"
+47-->INJECTED
+48        android:fullBackupContent="@xml/backup_rules"
+48-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:22:9-54
+49        android:icon="@mipmap/ic_launcher"
+49-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:23:9-43
+50        android:label="@string/app_name"
+50-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:24:9-41
+51        android:networkSecurityConfig="@xml/network_security_config"
+51-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\debug\AndroidManifest.xml:2:18-78
+52        android:roundIcon="@mipmap/ic_launcher_round"
+52-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:25:9-54
+53        android:supportsRtl="true"
+53-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:26:9-35
+54        android:theme="@style/Theme.WomenSafetyApp" >
+54-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:27:9-52
+55        <provider
+55-->INJECTED
+56            android:name="com.example.womensafetyapp.SosAudioFileProvider"
+57            android:authorities="com.example.womensafetyapp.sos-audio"
+57-->INJECTED
+58            android:exported="false"
+59            android:grantUriPermissions="true" >
+60            <meta-data
+61                android:name="android.support.FILE_PROVIDER_PATHS"
+62                android:resource="@xml/sos_audio_paths" />
+63        </provider>
+64
+65        <activity
+65-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:37:9-46:20
+66            android:name="com.example.womensafetyapp.MainActivity"
+66-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:38:13-41
+67            android:exported="true"
+67-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:39:13-36
+68            android:windowSoftInputMode="adjustResize" >
+68-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:40:13-55
+69            <intent-filter>
+69-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:41:13-45:29
+70                <action android:name="android.intent.action.MAIN" />
+70-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:42:17-69
+70-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:42:25-66
+71
+72                <category android:name="android.intent.category.LAUNCHER" />
+72-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:44:17-77
+72-->C:\Users\Haripriya\OneDrive\Documents\ChatGPT\WomenSafetySystem\android-app\app\src\main\AndroidManifest.xml:44:27-74
+73            </intent-filter>
+74        </activity>
+75
+76        <provider
+76-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\b43d55626585895595f4b87b01f60dfb\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+77            android:name="androidx.startup.InitializationProvider"
+77-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\b43d55626585895595f4b87b01f60dfb\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+78            android:authorities="com.example.womensafetyapp.androidx-startup"
+78-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\b43d55626585895595f4b87b01f60dfb\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+79            android:exported="false" >
+79-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\b43d55626585895595f4b87b01f60dfb\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+80            <meta-data
+80-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\b43d55626585895595f4b87b01f60dfb\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+81                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+81-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\b43d55626585895595f4b87b01f60dfb\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+82                android:value="androidx.startup" />
+82-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\b43d55626585895595f4b87b01f60dfb\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+83            <meta-data
+83-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\f9bd38d34590bea0216e053aa2ad824e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+84                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+84-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\f9bd38d34590bea0216e053aa2ad824e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+85                android:value="androidx.startup" />
+85-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\f9bd38d34590bea0216e053aa2ad824e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+86            <meta-data
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+88                android:value="androidx.startup" />
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+89        </provider>
+90
+91        <receiver
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+92            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+93            android:directBootAware="false"
+93-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+94            android:enabled="true"
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+95            android:exported="true"
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+96            android:permission="android.permission.DUMP" >
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+98                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+101                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+102            </intent-filter>
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+104                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+105            </intent-filter>
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+107                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+107-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+107-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Haripriya\.gradle\caches\9.6.0\transforms\e48b41be86cebfea51bb53b093b594c7\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+108            </intent-filter>
+109        </receiver>
+110    </application>
+111
+112</manifest>

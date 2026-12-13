@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:id="@+id/gpsStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Location unavailable" android:padding="8dp" android:textIsSelectable="true"/>
+    <Button android:id="@+id/gps" android:layout_width="match_parent" android:layout_height="56dp" android:text="Use device location"/>
+    <Button android:id="@+id/demoLocation" android:layout_width="match_parent" android:layout_height="56dp" android:text="Use Hyderabad Demo Location" android:visibility="gone"/>
+    <Button android:id="@+id/locationSettings" android:layout_width="match_parent" android:layout_height="56dp" android:text="Location settings"/>
+</LinearLayout>

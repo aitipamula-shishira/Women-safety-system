@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:id="@+id/contactAlertMode" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="18sp" android:textStyle="bold" android:padding="8dp"/>
+    <CheckBox android:id="@+id/contactAlertTestMode" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Test previews only (no messages sent)" android:checked="true" android:saveEnabled="false"/>
+    <TextView android:id="@+id/contactAlertStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp" android:textIsSelectable="true"/>
+    <Button android:id="@+id/reviewContactAlerts" android:layout_width="match_parent" android:layout_height="56dp" android:text="Review contact alerts"/>
+</LinearLayout>

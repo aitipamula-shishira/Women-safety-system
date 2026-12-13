@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Welcome. Plan with more context." android:textSize="27sp" android:textStyle="bold" android:textColor="#243C62" android:paddingBottom="20dp"/>
+    <EditText android:id="@+id/name" android:layout_width="match_parent" android:layout_height="56dp" android:hint="Name (for registration)" android:inputType="textPersonName"/>
+    <EditText android:id="@+id/email" android:layout_width="match_parent" android:layout_height="56dp" android:hint="Email" android:inputType="textEmailAddress"/>
+    <EditText android:id="@+id/password" android:layout_width="match_parent" android:layout_height="56dp" android:hint="Password (8–72 characters)" android:inputType="textPassword"/>
+    <Button android:id="@+id/login" android:layout_width="match_parent" android:layout_height="56dp" android:text="Sign in"/>
+    <Button android:id="@+id/register" android:layout_width="match_parent" android:layout_height="56dp" android:text="Create account"/>
+    <Button android:id="@+id/demo" android:layout_width="match_parent" android:layout_height="56dp" android:text="Enter labelled review demo"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Demo requires the backend demo profile. H2 demo storage and synthetic training data are explicitly labelled." android:padding="12dp"/>
+    <Button android:id="@+id/offlineSos" android:layout_width="match_parent" android:layout_height="56dp" android:text="SOS / offline queue"/>
+</LinearLayout>

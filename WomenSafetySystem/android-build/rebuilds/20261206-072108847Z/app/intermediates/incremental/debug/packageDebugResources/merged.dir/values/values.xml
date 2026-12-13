@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Women\'s Safety</string>
+    <string name="sos_audio_failed">Recording interrupted. The unfinished audio was discarded.</string>
+    <string name="sos_audio_interrupted_saved">Recording stopped when you left the screen. Saved privately.</string>
+    <string name="sos_audio_latest">Latest recording · %1$s</string>
+    <string name="sos_audio_limit_saved">Recording finished automatically. Saved privately.</string>
+    <string name="sos_audio_missing">No saved recording is available to share.</string>
+    <string name="sos_audio_no_share_app">No installed app can share this audio. The recording is still saved privately.</string>
+    <string name="sos_audio_not_saved">Could not save this recording. Try again and let it run briefly before stopping.</string>
+    <string name="sos_audio_permission_denied">Microphone permission denied. Allow it in Android settings to record audio.</string>
+    <string name="sos_audio_ready">Audio recording · Up to 15 seconds</string>
+    <string name="sos_audio_record">Record Audio</string>
+    <string name="sos_audio_recording">Recording audio…</string>
+    <string name="sos_audio_requesting_permission">Allow microphone access to start recording.</string>
+    <string name="sos_audio_saved">Recording saved privately.</string>
+    <string name="sos_audio_share">Share Recording</string>
+    <string name="sos_audio_share_failed">Could not open the share chooser. The recording is still saved privately.</string>
+    <string name="sos_audio_start_failed">Could not start recording. Check microphone access and try again.</string>
+    <string name="sos_audio_stop">Stop Recording</string>
+    <string name="sos_audio_unreadable">This recording is empty or unreadable. Record a new clip to share.</string>
+    <string name="sos_audio_voice_busy">Finish the voice SOS session before recording audio.</string>
+    <style name="Base.Theme.WomenSafetyApp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#243C62</item>
+        <item name="colorSecondary">#286B67</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        
+    </style>
+    <style name="Theme.WomenSafetyApp" parent="Base.Theme.WomenSafetyApp"/>
+</resources>

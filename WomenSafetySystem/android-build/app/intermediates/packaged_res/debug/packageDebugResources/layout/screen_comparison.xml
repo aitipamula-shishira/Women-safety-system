@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Available route estimates" android:textSize="20sp" android:textStyle="bold" android:textColor="#243C62" android:paddingBottom="8dp"/>
+    <Spinner android:id="@+id/routeSelector" android:layout_width="match_parent" android:layout_height="56dp" android:contentDescription="Selected route"/>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="320dp">
+        <org.maplibre.android.maps.MapView android:id="@+id/routeMap" android:layout_width="match_parent" android:layout_height="match_parent" app:maplibre_renderTextureMode="true"/>
+        <ImageButton android:id="@+id/fitRoute" android:layout_width="48dp" android:layout_height="48dp" android:layout_gravity="top|end" android:layout_margin="8dp" android:src="@android:drawable/ic_menu_mylocation" android:contentDescription="Fit complete route" android:tooltipText="Fit complete route" android:backgroundTint="#FFFFFF"/>
+        <TextView android:id="@+id/mapAttribution" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|end" android:padding="4dp" android:background="#EEFFFFFF" android:textColor="#243C62" android:textSize="11sp"/>
+    </FrameLayout>
+    <TextView android:id="@+id/mapStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="6dp" android:paddingBottom="8dp" android:textSize="13sp" android:textColor="#526078" android:accessibilityLiveRegion="polite"/>
+    <TextView android:id="@+id/selectedRouteTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:textStyle="bold" android:textSize="20sp"/>
+    <TextView android:id="@+id/selectedRouteDetails" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="#243C62" android:paddingTop="8dp" android:paddingBottom="12dp"/>
+    <TextView android:id="@+id/routeWeather" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="15sp" android:textColor="#243C62" android:paddingBottom="8dp"/>
+    <TextView android:id="@+id/routeNotice" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="#526078" android:paddingBottom="12dp"/>
+    <LinearLayout android:id="@+id/list" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+</LinearLayout>

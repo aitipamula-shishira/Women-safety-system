@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ask about your route or risk timeline" android:textSize="24sp" android:textStyle="bold"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="The assistant uses your latest server-recorded risk results. Gemini never calculates the numeric score." android:padding="12dp"/>
+    <EditText android:id="@+id/question" android:layout_width="match_parent" android:layout_height="100dp" android:hint="Why does this route have this risk score?" android:inputType="textMultiLine"/>
+    <Button android:id="@+id/ask" android:layout_width="match_parent" android:layout_height="56dp" android:text="Ask assistant"/>
+    <TextView android:id="@+id/reply" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="17sp" android:lineSpacingExtra="4dp" android:textIsSelectable="true" android:background="@drawable/safety_card" android:text="Plan a route first for a grounded explanation."/>
+</LinearLayout>

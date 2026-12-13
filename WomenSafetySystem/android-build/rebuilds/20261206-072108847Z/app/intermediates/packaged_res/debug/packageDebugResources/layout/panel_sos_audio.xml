@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp">
+
+    <TextView
+        android:id="@+id/sosAudioState"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:accessibilityLiveRegion="polite"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/recordAudio"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/sos_audio_record" />
+
+    <Button
+        android:id="@+id/stopAudio"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/sos_audio_stop"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/sosAudioLatest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/shareAudio"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/sos_audio_share" />
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.womensafetyapp.AlertPolicyTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-06T06:51:48.793Z" hostname="LAPTOP-EQKQ28DM" time="0.049">
+  <properties/>
+  <testcase name="genuineDeviceFixGetsDatedLink" classname="com.example.womensafetyapp.AlertPolicyTest" time="0.027"/>
+  <testcase name="phonesAreNormalizedAndValidatedWithoutRecipientInjection" classname="com.example.womensafetyapp.AlertPolicyTest" time="0.002"/>
+  <testcase name="emulatorFixIsOnlyIncludedInExplicitTestPreview" classname="com.example.womensafetyapp.AlertPolicyTest" time="0.002"/>
+  <testcase name="demoUnavailableAndUnidentifiedCoordinatesAreNotEmergencyLocations" classname="com.example.womensafetyapp.AlertPolicyTest" time="0.004"/>
+  <testcase name="staleSnapshotAndMissingMetadataCannotShareCoordinates" classname="com.example.womensafetyapp.AlertPolicyTest" time="0.002"/>
+  <testcase name="noAutomaticRetriesAfterComposeOpensOrOutcomeIsUnknown" classname="com.example.womensafetyapp.AlertPolicyTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

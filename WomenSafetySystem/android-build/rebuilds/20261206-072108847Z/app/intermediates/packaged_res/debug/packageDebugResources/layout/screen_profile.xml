@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:id="@+id/profileEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="18sp"/>
+    <EditText android:id="@+id/profileName" android:layout_width="match_parent" android:layout_height="56dp" android:hint="Name" android:inputType="textPersonName"/>
+    <Switch android:id="@+id/alerts" android:layout_width="match_parent" android:layout_height="56dp" android:text="Foreground trip alerts" android:checked="true"/>
+    <Button android:id="@+id/saveProfile" android:layout_width="match_parent" android:layout_height="56dp" android:text="Save profile"/>
+    <EditText android:id="@+id/backendUrl" android:layout_width="match_parent" android:layout_height="56dp" android:hint="Backend URL" android:inputType="textUri"/>
+    <Button android:id="@+id/saveBackend" android:layout_width="match_parent" android:layout_height="56dp" android:text="Save server address"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Emulator: http://10.0.2.2:8080. Debug HTTP is permitted only for loopback/emulator hosts. Trips refresh while the app is in the foreground. No continuous background monitoring." android:padding="12dp"/>
+    <Button android:id="@+id/signOut" android:layout_width="match_parent" android:layout_height="56dp" android:text="Sign out"/>
+</LinearLayout>

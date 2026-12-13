@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/safety_card" android:layout_marginBottom="12dp">
+    <TextView android:id="@+id/cardTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="20sp" android:textStyle="bold" android:textColor="#243C62"/>
+    <TextView android:id="@+id/cardBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="#33435C" android:paddingTop="8dp"/>
+    <LinearLayout android:id="@+id/cardActions" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+</LinearLayout>
